@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual explica el modelo de datos `EntidadProyecto`, el uso del operador flecha (`->`) y el pasaje por dirección utilizados en **sistemaproyecto**. Está pensado como base para estructurar las variables del prototipo del Proyecto Integrador Anual (P.I.A.).

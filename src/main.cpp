@@ -4,6 +4,7 @@
    Actividad 5: Modelado de datos con Structs y Punteros
    E.E.S.T. N° 1 "Eduardo Ader" -- Vicente López -- LPR 5° 3°
    Estudiante: Ian Quiroga - 5to 3ra
+   GitHub: pachusUwu (nombre visible: IanQuiroga)
    ====================================================================
 */
 #include <iostream>

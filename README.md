@@ -8,6 +8,8 @@ Modelado de un **sensor del prototipo del Proyecto Integrador Anual** con un `st
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Modelo
 
 ```cpp
