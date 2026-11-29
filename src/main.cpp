@@ -3,7 +3,7 @@
    Archivo: src/main.cpp
    Actividad 5: Modelado de datos con Structs y Punteros
    E.E.S.T. N° 1 "Eduardo Ader" -- Vicente López -- LPR 5° 3°
-   Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias
+   Estudiante: Ian Quiroga - 5to 3ra
    ====================================================================
 */
 #include <iostream>
@@ -28,7 +28,7 @@ int main() {
 
     cout << "=====================================================" << endl;
     cout << " MODELADO STRUCT - ESTUDIANTES:                      " << endl;
-    cout << " Ian Quiroga, Santino Laudati y Dante Iglesias       " << endl;
+    cout << " Ian Quiroga - 5to 3ra                               " << endl;
     cout << "=====================================================" << endl;
 
     // Invocación enviando la dirección física de memoria con '&'

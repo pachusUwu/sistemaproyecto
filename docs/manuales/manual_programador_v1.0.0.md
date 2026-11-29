@@ -26,7 +26,7 @@ Este manual explica el modelo de datos `EntidadProyecto`, el uso del operador fl
 ```
 sistemaproyecto/
 ├── .gitignore  ├── .gitattributes  ├── LICENSE  ├── README.md
-├── docs/InformeEEST1_LPR2026_ACT05_G03_v1.0.0.pdf
+├── docs/InformeEEST1_LPR2026_ACT05_QuirogaIan_v1.0.0.pdf
 ├── docs/manuales/manual_programador_v1.0.0.(md|pdf)
 ├── src/main.cpp
 └── capturas/ejecucion_struct.png

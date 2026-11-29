@@ -2,15 +2,11 @@
 
 Modelado de un **sensor del prototipo del Proyecto Integrador Anual** con un `struct` de C++. Los datos se cargan en una función que recibe la dirección de la estructura y usa el operador flecha (`->`).
 
-**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Grupo G03 · Prof. Mansilla Muñoz York E.
+**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-| Integrante | Rol |
-|---|---|
-| Ian Quiroga | Código del struct y de `cargarDatos()` |
-| Santino Laudati | Informe APA v7 y manual del programador |
-| Dante Iglesias | Repositorio (ramas `main`/`development`), capturas |
+Ian Quiroga – 5.º 3.ª
 
 ## Modelo
 
@@ -37,5 +33,5 @@ g++ src/main.cpp -o src/sistemaproyecto.exe
 
 ## Documentación
 
-- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT05_G03_v1.0.0.pdf)
+- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT05_QuirogaIan_v1.0.0.pdf)
 - [Manual del programador (md)](docs/manuales/manual_programador_v1.0.0.md) · [pdf](docs/manuales/manual_programador_v1.0.0.pdf)
